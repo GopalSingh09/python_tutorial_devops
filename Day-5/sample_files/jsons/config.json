@@ -1,0 +1,5 @@
+{
+    "app": "payment-service",
+    "environment": "development",
+    "replicas": 2
+}

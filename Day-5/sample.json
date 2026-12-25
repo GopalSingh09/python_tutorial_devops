@@ -1,0 +1,6 @@
+{
+    "app": "payment",
+    "environment": "dev",
+    "replicas": 2,
+    "running": false
+}

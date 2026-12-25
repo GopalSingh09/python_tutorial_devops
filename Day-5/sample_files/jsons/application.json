@@ -1,0 +1,6 @@
+{
+    "app": "inventory-service",
+    "environment": "development",
+    "replicas": 2,
+    "enabled": true
+}

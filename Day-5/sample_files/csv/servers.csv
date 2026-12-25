@@ -1,0 +1,4 @@
+name,ip_address,status
+web-server-01,192.168.1.10,active
+web-server-02,192.168.1.11,active
+database-server-01,192.168.1.20,maintenance

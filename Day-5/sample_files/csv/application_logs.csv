@@ -1,0 +1,6 @@
+date,level,service,message
+2026-12-17,INFO,payment-service,Application started
+2026-12-17,ERROR,payment-service,Database connection failed
+2026-12-18,WARNING,inventory-service,High memory usage
+2026-12-18,ERROR,payment-service,Payment service unavailable
+2026-12-19,INFO,inventory-service,Application stopped

@@ -1,0 +1,7 @@
+app: payment-service
+database:
+  host: db.example.local
+  port: 5432
+servers:
+  - web-server-01
+  - web-server-02

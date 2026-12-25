@@ -1,0 +1,9 @@
+{
+    "app": "payment-service",
+    "environment": "production",
+    "database": {
+        "host": "db.example.local",
+        "port": 5432
+    },
+    "replicas": [2, 3, 4]
+}

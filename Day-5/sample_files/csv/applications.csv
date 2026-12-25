@@ -1,0 +1,4 @@
+app,environment,replicas,enabled
+payment-service,development,2,true
+inventory-service,staging,3,true
+notification-service,production,2,false
